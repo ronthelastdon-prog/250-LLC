@@ -1,0 +1,6 @@
+{
+  "name": "American Cities OS",
+  "description": "A minimalist, terminal-inspired city intelligence briefing and live operations dashboard for major American cities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
